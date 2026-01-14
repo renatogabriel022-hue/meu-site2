@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <title>App Inteligente para Gestão de Mesas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #1f2933, #111827);
+      color: #f9fafb;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: #111827;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+    .card {
+      background: #1f2937;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    footer {
+      background: #020617;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+    .music-player {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    }
+    .music-player button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .music-player button:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>App Inteligente para Gestão e Otimização de Mesas</h1>
+  <p>Uma solução inovadora para restaurantes e cafés, baseada em Inteligência Artificial, que prevê lotação e recomenda mesas de forma inteligente.</p>
+  <img src="restaurante.jpg" alt="Restaurante moderno" style="margin-top:30px;max-width:90%;border-radius:12px;box-shadow:0 10px 20px rgba(0,0,0,0.4);" />
+</header>
+
+<section>
+  <h2>Elementos do Grupo</h2>
+  <div class="card">
+    <ul>
+      <li>Renato</li>
+      <li>Iago</li>
+     
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Introdução</h2>
+  <div class="card">
+    <p>Este projeto apresenta uma solução moderna que utiliza Inteligência Artificial para melhorar a organização dos restaurantes, reduzir filas e aumentar a satisfação dos clientes.</p>
+    <img src="app.jpg" alt="Aplicação inteligente" style="margin-top:20px;width:100%;border-radius:10px;" />
+  </div>
+</section>
+
+<section>
+  <h2>Previsão de Lotação</h2>
+  <div class="card">
+    <p>A IA analisa automaticamente vários dados:</p>
+    <ul>
+      <li>Histórico de clientes</li>
+      <li>Hora do dia</li>
+      <li>Dia da semana</li>
+      <li>Condições meteorológicas</li>
+    </ul>
+   <a href="https://www.youtube.com/watch?v=thkrtV-9Tgg" target="_blank">
+    📹 Ver no YouTube
+  </a>
+    <p><strong>Benefícios para o dono:</strong></p>
+    <ul>
+      <li>Melhor gestão da equipa</li>
+      <li>Gestão eficiente de reservas</li>
+      <li>Redução de atrasos e filas</li>
+    </ul>
+  </div>
+</section>
+
+
+<section>
+  <h2>Recomendação Inteligente de Mesas</h2>
+  <div class="card">
+    <p>Funciona como um <em>Netflix das mesas</em>, recomendando automaticamente a melhor opção para cada cliente.</p>
+    <ul>
+      <li>Preferências pessoais</li>
+      <li>Histórico de visitas</li>
+      <li>Condições do restaurante</li>
+    </ul>
+    <img src="mesas.jpg" alt="Mapa inteligente de mesas" style="margin-top:20px;width:100%;border-radius:10px;" />
+  </div>
+</section>
+
+<section>
+  <h2>Inovação do Projeto</h2>
+  <div class="card">
+    <ul>
+      <li>Prevê o movimento antes de acontecer</li>
+      <li>Evita acumulação de pessoas</li>
+      <li>Experiência personalizada e rápida</li>
+      <li>Gestão totalmente inteligente</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Conclusão</h2>
+  <div class="card">
+    <p>Este sistema moderniza completamente a forma como restaurantes e cafés funcionam, aumentando eficiência, conforto e organização, estando preparado para o futuro.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 - Projeto Académico | App Inteligente de Gestão de Mesas</p>
+</footer>
+
+<!-- Música -->
+<div class="music-player">
+  <audio id="bg-music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+   
+  </audio>
+  <button onclick="toggleMusic()">🎵 Música</button>
+</div>
+
+<script>
+  const music = document.getElementById('bg-music');
+  let playing = false;
+
+  function toggleMusic() {
+    if (!playing) {
+      music.play();
+      playing = true;
+    } else {
+      music.pause();
+      playing = false;
+    }
+  }
+</script>
+
+</body>
+</html>
